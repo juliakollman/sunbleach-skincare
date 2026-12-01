@@ -248,10 +248,16 @@
     .feature-card:nth-child(2) { background: var(--yellow); }
     .feature-card:nth-child(3) { background: var(--turquoise); }
 
-    .feature-card .emoji {
-      display: block;
+    .feature-card .num {
+      display: inline-block;
       margin-bottom: 20px;
-      font-size: 2.4rem;
+      padding: 4px 14px;
+      border: 2px solid var(--ink);
+      border-radius: 999px;
+      background: var(--white);
+      font-size: 0.85rem;
+      font-weight: 800;
+      letter-spacing: 1px;
     }
 
     .feature-card h3 {
@@ -401,6 +407,7 @@
     <a class="logo" href="index.html" aria-label="Sunbleach home">sunbleach<span>®</span></a>
     <nav aria-label="Main navigation">
       <a href="index.html">Home</a>
+      <a href="cleanser.html">Cleanser</a>
       <a href="moisturizer.html">Moisturizer</a>
       <a href="sunscreen.html">Sunscreen</a>
       <a href="barrier.html" aria-current="page">Skin Barrier</a>
@@ -439,7 +446,7 @@
 
       <div class="feature-grid">
         <article class="feature-card">
-          <span class="emoji" aria-hidden="true">💧</span>
+          <span class="num">01</span>
           <h3>Helps hold in moisture</h3>
           <p>
             A healthy skin barrier helps reduce water loss and supports skin
@@ -448,7 +455,7 @@
         </article>
 
         <article class="feature-card">
-          <span class="emoji" aria-hidden="true">🛡️</span>
+          <span class="num">02</span>
           <h3>Helps keep irritants out</h3>
           <p>
             The outer skin layer acts as a protective barrier against many
@@ -457,7 +464,7 @@
         </article>
 
         <article class="feature-card">
-          <span class="emoji" aria-hidden="true">🌵</span>
+          <span class="num">03</span>
           <h3>Dry weather can be a factor</h3>
           <p>
             Low humidity, hot showers, harsh cleansers, and overusing exfoliating
@@ -617,6 +624,7 @@
       </div>
       <div class="footer-links">
         <a href="index.html">Home</a>
+        <a href="cleanser.html">Cleanser</a>
         <a href="moisturizer.html">Moisturizer</a>
         <a href="sunscreen.html">Sunscreen</a>
         <a href="barrier.html">Skin Barrier</a>
