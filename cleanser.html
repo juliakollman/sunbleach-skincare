@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Soft Reset Gentle Cleanser | Sunbleach Skincare</title>
+  <meta name="description" content="How to choose and use a gentle face cleanser for dry skin in hot, dry weather, plus how often to wash and how to remove sunscreen.">
+  <style>
+    :root {
+      --coral: #FF684A;
+      --pink: #FFB7C5;
+      --yellow: #FFD85A;
+      --turquoise: #76D9C3;
+      --vanilla: #FFF8EF;
+      --ink: #252321;
+      --white: #FFFFFF;
+      --radius: 24px;
+      --shadow: 5px 5px 0 var(--ink);
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      background: var(--vanilla);
+      color: var(--ink);
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.65;
+    }
+
+    a { color: inherit; }
+
+    .notice {
+      padding: 10px 18px;
+      background: var(--ink);
+      color: var(--white);
+      text-align: center;
+      font-size: 0.76rem;
+      line-height: 1.5;
+    }
+
+    .site-header {
+      padding: 20px 6%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 22px;
+      border-bottom: 2px solid var(--ink);
+    }
+
+    .logo {
+      text-decoration: none;
+      font-weight: 1000;
+      font-size: 1.7rem;
+      letter-spacing: -1.5px;
+      line-height: 1;
+    }
+
+    .logo span { color: var(--coral); }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      gap: 8px;
+    }
+
+    nav a {
+      padding: 8px 13px;
+      border: 1.5px solid transparent;
+      border-radius: 30px;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 800;
+    }
+
+    nav a:hover,
+    nav a[aria-current="page"] {
+      background: var(--yellow);
+      border-color: var(--ink);
+    }
+
+    .hero {
+      width: 90%;
+      max-width: 1400px;
+      margin: 28px auto 0;
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      overflow: hidden;
+      border: 2px solid var(--ink);
+      border-radius: 32px;
+      background: var(--pink);
+      box-shadow: var(--shadow);
+    }
+
+    .hero-copy {
+      padding: clamp(30px, 6vw, 76px);
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      justify-content: center;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      margin-bottom: 18px;
+      padding: 7px 13px;
+      border: 1.5px solid var(--ink);
+      border-radius: 30px;
+      background: var(--yellow);
+      font-size: 0.75rem;
+      font-weight: 900;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+    }
+
+    h1, h2, h3 {
+      margin-top: 0;
+      line-height: 1;
+      letter-spacing: -2px;
+    }
+
+    h1 {
+      margin-bottom: 22px;
+      font-size: clamp(3.4rem, 7vw, 7rem);
+      font-weight: 1000;
+      text-transform: uppercase;
+    }
+
+    h1 span {
+      color: var(--coral);
+      font-family: Georgia, "Times New Roman", serif;
+      font-style: italic;
+      text-transform: none;
+      letter-spacing: -3px;
+    }
+
+    .hero-copy p {
+      max-width: 520px;
+      margin: 0 0 25px;
+      font-size: 1.08rem;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 13px 22px;
+      border: 2px solid var(--ink);
+      border-radius: 40px;
+      background: var(--yellow);
+      text-decoration: none;
+      font-weight: 900;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .button:hover {
+      transform: translate(-2px, -2px);
+      box-shadow: 4px 4px 0 var(--ink);
+    }
+
+    .hero-art {
+      min-height: 390px;
+      padding: 30px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--yellow);
+      position: relative;
+    }
+
+    .jar {
+      width: 210px;
+      max-width: 75%;
+      height: 220px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      border: 3px solid var(--ink);
+      border-radius: 25px 25px 45px 45px;
+      background: var(--vanilla);
+      box-shadow: 8px 8px 0 var(--ink);
+      font-size: 1.5rem;
+      font-weight: 1000;
+      line-height: 1.05;
+      text-align: center;
+      text-transform: uppercase;
+      transform: rotate(-5deg);
+    }
+
+    .jar::before {
+      content: "";
+      position: absolute;
+      width: 205px;
+      max-width: 100%;
+      height: 28px;
+      top: -24px;
+      border: 3px solid var(--ink);
+      border-radius: 9px;
+      background: var(--turquoise);
+    }
+
+    .section {
+      width: 88%;
+      max-width: 1100px;
+      margin: 82px auto;
+    }
+
+    .section-heading {
+      max-width: 760px;
+      margin-bottom: 30px;
+    }
+
+    .mini-label {
+      display: inline-block;
+      margin-bottom: 12px;
+      font-size: 0.78rem;
+      font-weight: 1000;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    h2 {
+      margin-bottom: 18px;
+      font-size: clamp(2.5rem, 5vw, 4.7rem);
+      font-weight: 1000;
+      text-transform: uppercase;
+    }
+
+    .section-heading p { max-width: 680px; }
+
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .feature-card {
+      padding: 24px;
+      border: 2px solid var(--ink);
+      border-radius: var(--radius);
+      background: var(--white);
+      box-shadow: 4px 4px 0 var(--ink);
+    }
+
+    .feature-card:nth-child(1) { background: var(--pink); }
+    .feature-card:nth-child(2) { background: var(--yellow); }
+    .feature-card:nth-child(3) { background: var(--turquoise); }
+
+    .feature-card .num {
+      display: inline-block;
+      margin-bottom: 20px;
+      padding: 4px 14px;
+      border: 2px solid var(--ink);
+      border-radius: 999px;
+      background: var(--white);
+      font-size: 0.85rem;
+      font-weight: 800;
+      letter-spacing: 1px;
+    }
+
+    .feature-card h3 {
+      margin-bottom: 12px;
+      font-size: 1.55rem;
+      letter-spacing: -0.8px;
+    }
+
+    .feature-card p { margin-bottom: 0; }
+
+    .split {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 30px;
+      align-items: stretch;
+    }
+
+    .content-panel {
+      padding: clamp(25px, 4vw, 42px);
+      border: 2px solid var(--ink);
+      border-radius: var(--radius);
+      background: var(--turquoise);
+    }
+
+    .content-panel.pink { background: var(--pink); }
+    .content-panel.yellow { background: var(--yellow); }
+
+    .content-panel h2 { font-size: clamp(2rem, 4vw, 3.2rem); }
+
+    .content-panel ul,
+    .content-panel ol {
+      padding-left: 22px;
+    }
+
+    .content-panel li { margin-bottom: 10px; }
+
+    .callout {
+      margin-top: 25px;
+      padding: 18px 20px;
+      border-left: 6px solid var(--coral);
+      border-radius: 0 14px 14px 0;
+      background: var(--white);
+    }
+
+    .faq {
+      padding: 22px 0;
+      border-top: 2px solid var(--ink);
+    }
+
+    .faq h3 {
+      margin-bottom: 10px;
+      font-size: 1.35rem;
+      letter-spacing: -0.5px;
+    }
+
+    .faq p { margin-bottom: 0; }
+
+    footer {
+      margin-top: 90px;
+      padding: 38px 6% 24px;
+      border-top: 2px solid var(--ink);
+      background: var(--pink);
+    }
+
+    .footer-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 30px;
+      flex-wrap: wrap;
+    }
+
+    .footer-top p { max-width: 450px; }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .footer-links a {
+      font-weight: 800;
+      text-decoration-thickness: 2px;
+      text-underline-offset: 4px;
+    }
+
+    .footer-notice {
+      margin-top: 28px;
+      padding-top: 18px;
+      border-top: 1.5px solid var(--ink);
+      font-size: 0.76rem;
+    }
+
+    @media (max-width: 850px) {
+      .site-header { align-items: flex-start; flex-direction: column; }
+      nav { justify-content: flex-start; }
+      .hero { grid-template-columns: 1fr; }
+      .hero-art { min-height: 300px; }
+      .feature-grid { grid-template-columns: 1fr; }
+      .split { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 480px) {
+      .site-header { padding: 18px 5%; }
+      nav a { padding: 7px 10px; font-size: 0.8rem; }
+      .hero { width: 92%; border-radius: 22px; }
+      .hero-copy { padding: 30px 22px; }
+      h1 { font-size: clamp(3.1rem, 15vw, 4.8rem); }
+      .section { width: 90%; margin: 62px auto; }
+    }
+  </style>
+</head>
+<body>
+  <div class="notice">
+    This is a fictional website created for educational purposes as part of MKTG:4400 at the University of Iowa. It is not a real business.
+  </div>
+
+  <header class="site-header">
+    <a class="logo" href="index.html" aria-label="Sunbleach home">sunbleach<span>®</span></a>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="cleanser.html" aria-current="page">Cleanser</a>
+      <a href="moisturizer.html">Moisturizer</a>
+      <a href="sunscreen.html">Sunscreen</a>
+      <a href="barrier.html">Skin Barrier</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">Clean skin, no squeak required</span>
+        <h1>Wash the day.<br><span>Keep the comfort.</span></h1>
+        <p>
+          Sunscreen, sweat, and dust build up fast on hot, dry days. A gentle
+          cleanser helps clear all of it away without leaving your face feeling
+          tight, stripped, or thirsty for the rest of the evening.
+        </p>
+        <a class="button" href="#gentle-cleansing">Start with a soft reset ↗</a>
+      </div>
+
+      <div class="hero-art" aria-label="Decorative cleanser bottle illustration">
+        <div class="jar">The Soft<br>Reset</div>
+      </div>
+    </section>
+
+    <section class="section" id="gentle-cleansing">
+      <div class="section-heading">
+        <span class="mini-label">The gentle cleanser edit</span>
+        <h2>Clean is a feeling, not a squeak.</h2>
+        <p>
+          Many people expect skin to feel squeaky after washing, but that tight
+          feeling can mean a cleanser removed more than dirt. In dry desert air,
+          your skin has less moisture to spare, so a mild formula and a light
+          touch usually make more sense than a strong scrub.
+        </p>
+      </div>
+
+      <div class="feature-grid">
+        <article class="feature-card">
+          <span class="num">01</span>
+          <h3>Choose a mild formula</h3>
+          <p>
+            Look for a gentle, fragrance-free cleanser. Cream, gel, and milky
+            textures can all work. What matters is how your skin feels after
+            you rinse.
+          </p>
+        </article>
+
+        <article class="feature-card">
+          <span class="num">02</span>
+          <h3>Keep water lukewarm</h3>
+          <p>
+            Very hot water can feel relaxing, but it may leave skin drier.
+            Lukewarm water rinses cleanser away while staying kinder to your
+            skin barrier.
+          </p>
+        </article>
+
+        <article class="feature-card">
+          <span class="num">03</span>
+          <h3>Use your fingertips</h3>
+          <p>
+            Massage cleanser in for about thirty seconds, rinse, and pat dry
+            with a soft towel. Rough washcloths and harsh scrubbing are not
+            required for clean skin.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section split">
+      <article class="content-panel">
+        <span class="mini-label">Your routine, simplified</span>
+        <h2>When and how often to cleanse.</h2>
+        <ol>
+          <li><strong>Evening.</strong> Wash your face at night to remove sunscreen, sweat, makeup, and the dust of the day.</li>
+          <li><strong>Morning.</strong> A quick rinse or a light cleanse is enough for many people. Skip it if your skin already feels dry.</li>
+          <li><strong>After a workout.</strong> Cleanse after heavy sweating so salt and oil do not sit on your skin for hours.</li>
+          <li><strong>Then hydrate.</strong> Apply moisturizer while your skin is still slightly damp.</li>
+        </ol>
+      </article>
+
+      <article class="content-panel yellow">
+        <span class="mini-label">Meet the concept</span>
+        <h2>The Soft Reset.</h2>
+        <p>
+          In the fictional Sunbleach lineup, The Soft Reset is our imagined
+          gentle cleanser and the first step in a three-step routine. Its
+          desert-inspired concept takes cues from aloe and oat, with a focus on
+          washing away the day while leaving skin comfortable.
+        </p>
+        <p>
+          Think low-foam, easy to rinse, and simple enough to use every night.
+        </p>
+        <div class="callout">
+          <strong>Ingredient note:</strong> Aloe and oat are inspiration for
+          this fictional product concept, not a verified ingredient list or a
+          claim of proven results.
+        </div>
+      </article>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <span class="mini-label">Frequently asked questions</span>
+        <h2>Cleansing questions, answered.</h2>
+      </div>
+
+      <div class="faq">
+        <h3>Do I need to double cleanse to remove sunscreen?</h3>
+        <p>
+          Not always. Many people find one gentle cleanse is enough. If you
+          wear water-resistant sunscreen or heavy makeup, a second cleanse or a
+          cleansing balm first may help. Notice how your skin responds.
+        </p>
+      </div>
+
+      <div class="faq">
+        <h3>Is a foaming cleanser bad for dry skin?</h3>
+        <p>
+          Foam on its own is not the problem. Some foaming cleansers are gentle
+          and some are harsh. If your skin feels tight or itchy after washing,
+          try a milder, creamier option.
+        </p>
+      </div>
+
+      <div class="faq">
+        <h3>What if a cleanser burns or stings?</h3>
+        <p>
+          Rinse it off and stop using it. Fragrance-free products may be easier
+          on sensitive skin. Seek medical advice if irritation is severe,
+          lasts, or comes with swelling or a rash.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="content-panel pink">
+        <span class="mini-label">Next up</span>
+        <h2>Cleanse first. Quench second.</h2>
+        <p>
+          A gentle wash sets up the rest of your routine. Next, learn how to
+          choose a moisturizer that keeps dry summer skin comfortable.
+        </p>
+        <a class="button" href="moisturizer.html">Explore moisturizer ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-top">
+      <div>
+        <a class="logo" href="index.html">sunbleach<span>®</span></a>
+        <p>Desert-inspired skincare ideas for sunny days, dry air, and everyday routines.</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="cleanser.html">Cleanser</a>
+        <a href="moisturizer.html">Moisturizer</a>
+        <a href="sunscreen.html">Sunscreen</a>
+        <a href="barrier.html">Skin Barrier</a>
+      </div>
+    </div>
+    <div class="footer-notice">
+      This is a fictional website created for educational purposes as part of MKTG:4400 at the University of Iowa. It is not a real business.
+    </div>
+  </footer>
+</body>
+</html>
