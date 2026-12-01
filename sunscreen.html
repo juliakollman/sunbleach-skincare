@@ -242,10 +242,16 @@
     .feature-card:nth-child(2) { background: var(--pink); }
     .feature-card:nth-child(3) { background: var(--turquoise); }
 
-    .feature-card .emoji {
-      display: block;
+    .feature-card .num {
+      display: inline-block;
       margin-bottom: 20px;
-      font-size: 2.4rem;
+      padding: 4px 14px;
+      border: 2px solid var(--ink);
+      border-radius: 999px;
+      background: var(--white);
+      font-size: 0.85rem;
+      font-weight: 800;
+      letter-spacing: 1px;
     }
 
     .feature-card h3 {
@@ -393,6 +399,7 @@
     <a class="logo" href="index.html" aria-label="Sunbleach home">sunbleach<span>®</span></a>
     <nav aria-label="Main navigation">
       <a href="index.html">Home</a>
+      <a href="cleanser.html">Cleanser</a>
       <a href="moisturizer.html">Moisturizer</a>
       <a href="sunscreen.html" aria-current="page">Sunscreen</a>
       <a href="barrier.html">Skin Barrier</a>
@@ -413,7 +420,7 @@
       </div>
 
       <div class="hero-art" aria-label="Decorative sun illustration">
-        <div class="sun-disc" aria-hidden="true">☀</div>
+        <div class="sun-disc" aria-hidden="true"></div>
         <span class="sticker">SPF EVERY DAY!</span>
       </div>
     </section>
@@ -431,7 +438,7 @@
 
       <div class="feature-grid">
         <article class="feature-card">
-          <span class="emoji" aria-hidden="true">🛡️</span>
+          <span class="num">01</span>
           <h3>Broad-spectrum matters</h3>
           <p>
             Broad-spectrum sunscreen protects against both UVA and UVB rays.
@@ -440,7 +447,7 @@
         </article>
 
         <article class="feature-card">
-          <span class="emoji" aria-hidden="true">🪨</span>
+          <span class="num">02</span>
           <h3>Meet mineral filters</h3>
           <p>
             Mineral sunscreens use zinc oxide, titanium dioxide, or both as
@@ -449,7 +456,7 @@
         </article>
 
         <article class="feature-card">
-          <span class="emoji" aria-hidden="true">🔁</span>
+          <span class="num">03</span>
           <h3>Reapply, please</h3>
           <p>
             Apply generously and reapply at least every two hours outdoors,
@@ -588,6 +595,7 @@
       </div>
       <div class="footer-links">
         <a href="index.html">Home</a>
+        <a href="cleanser.html">Cleanser</a>
         <a href="moisturizer.html">Moisturizer</a>
         <a href="sunscreen.html">Sunscreen</a>
         <a href="barrier.html">Skin Barrier</a>
